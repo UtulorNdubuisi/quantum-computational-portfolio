@@ -1,9 +1,10 @@
 # Quantum Computational Physics Portfolio
 
 ## Author
-Utulor Ndubuisi  
-Theoretical Physicist | Computational Physics | Quantum Systems | Scientific Machine Learning
 
+Utulor Ndubuisi
+
+Theoretical Physicist | Computational Physics | Quantum Systems | Scientific Machine Learning
 ---
 
 ## Overview
